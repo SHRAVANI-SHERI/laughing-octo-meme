@@ -1,0 +1,9 @@
+UserID,Page,SessionDuration,PagesVisited,DropOff
+101,Home,5,3,No
+102,Products,2,1,Yes
+103,Home,10,5,No
+104,Checkout,1,1,Yes
+105,Blog,7,4,No
+106,Products,3,2,Yes
+107,Home,8,6,No
+108,Checkout,2,1,Yes
